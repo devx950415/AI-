@@ -1,0 +1,786 @@
+{
+ "field": "mechanical",
+ "drawing_title": "1階 空調・換気・衛生平面図、配管・ダクト表",
+ "scale": "1/100, 1/30",
+ "summary": "事務所1階の空調、換気、給排水衛生の図面です。",
+ "quantity_table": [
+  {
+   "no": 1,
+   "name": "天井カセット形エアコン ACP-1",
+   "spec": "室内機",
+   "quantity": 4.0,
+   "unit": "台",
+   "page": 2,
+   "bbox": [
+    1175.3,
+    264.6,
+    1995.3,
+    299.6
+   ]
+  },
+  {
+   "no": 2,
+   "name": "エアコン室外機",
+   "spec": "",
+   "quantity": 1.0,
+   "unit": "台",
+   "page": 2,
+   "bbox": [
+    1175.3,
+    299.6,
+    1995.3,
+    334.6
+   ]
+  },
+  {
+   "no": 3,
+   "name": "冷媒管",
+   "spec": "φ9.5/φ15.9 保温共",
+   "quantity": 28.0,
+   "unit": "m",
+   "page": 2,
+   "bbox": [
+    1175.3,
+    334.6,
+    1995.3,
+    369.5
+   ]
+  },
+  {
+   "no": 4,
+   "name": "ドレン管",
+   "spec": "VP25",
+   "quantity": 22.0,
+   "unit": "m",
+   "page": 2,
+   "bbox": [
+    1175.3,
+    369.5,
+    1995.3,
+    404.5
+   ]
+  },
+  {
+   "no": 5,
+   "name": "全熱交換器 HEX-1",
+   "spec": "",
+   "quantity": 2.0,
+   "unit": "台",
+   "page": 2,
+   "bbox": [
+    1175.3,
+    404.5,
+    1995.3,
+    439.5
+   ]
+  },
+  {
+   "no": 6,
+   "name": "角ダクト",
+   "spec": "亜鉛鉄板",
+   "quantity": 7.8,
+   "unit": "m2",
+   "page": 2,
+   "bbox": [
+    1175.3,
+    439.5,
+    1995.3,
+    474.5
+   ]
+  },
+  {
+   "no": 7,
+   "name": "スパイラルダクト",
+   "spec": "φ150",
+   "quantity": 18.0,
+   "unit": "m",
+   "page": 2,
+   "bbox": [
+    1175.3,
+    474.5,
+    1995.3,
+    509.5
+   ]
+  },
+  {
+   "no": 8,
+   "name": "制気口",
+   "spec": "VHS 200×200",
+   "quantity": 6.0,
+   "unit": "個",
+   "page": 2,
+   "bbox": [
+    1175.3,
+    509.5,
+    1995.3,
+    544.5
+   ]
+  },
+  {
+   "no": 9,
+   "name": "ダクト保温",
+   "spec": "GW25",
+   "quantity": 15.6,
+   "unit": "m2",
+   "page": 2,
+   "bbox": [
+    1175.3,
+    544.5,
+    1995.3,
+    579.5
+   ]
+  },
+  {
+   "no": 10,
+   "name": "給水管（屋内）",
+   "spec": "HIVP20",
+   "quantity": 18.0,
+   "unit": "m",
+   "page": 2,
+   "bbox": [
+    1175.3,
+    579.5,
+    1995.3,
+    614.5
+   ]
+  },
+  {
+   "no": 11,
+   "name": "給水管（地中）",
+   "spec": "HIVP25",
+   "quantity": 12.0,
+   "unit": "m",
+   "page": 2,
+   "bbox": [
+    1175.3,
+    614.5,
+    1995.3,
+    649.4
+   ]
+  },
+  {
+   "no": 12,
+   "name": "排水管",
+   "spec": "VP75",
+   "quantity": 14.0,
+   "unit": "m",
+   "page": 2,
+   "bbox": [
+    1175.3,
+    649.4,
+    1995.3,
+    684.4
+   ]
+  },
+  {
+   "no": 13,
+   "name": "排水管",
+   "spec": "VP100",
+   "quantity": 10.0,
+   "unit": "m",
+   "page": 2,
+   "bbox": [
+    1175.3,
+    684.4,
+    1995.3,
+    719.4
+   ]
+  },
+  {
+   "no": 14,
+   "name": "大便器",
+   "spec": "洋風 ロータンク",
+   "quantity": 3.0,
+   "unit": "組",
+   "page": 2,
+   "bbox": [
+    1175.3,
+    719.4,
+    1995.3,
+    754.4
+   ]
+  },
+  {
+   "no": 15,
+   "name": "小便器",
+   "spec": "壁掛形",
+   "quantity": 2.0,
+   "unit": "組",
+   "page": 2,
+   "bbox": [
+    1175.3,
+    754.4,
+    1995.3,
+    789.4
+   ]
+  },
+  {
+   "no": 16,
+   "name": "洗面器",
+   "spec": "カウンター形",
+   "quantity": 3.0,
+   "unit": "組",
+   "page": 2,
+   "bbox": [
+    1175.3,
+    789.4,
+    1995.3,
+    824.4
+   ]
+  },
+  {
+   "no": 17,
+   "name": "汚水桝",
+   "spec": "塩ビ製 φ150",
+   "quantity": 2.0,
+   "unit": "箇所",
+   "page": 2,
+   "bbox": [
+    1175.3,
+    824.4,
+    1995.3,
+    859.4
+   ]
+  }
+ ],
+ "items": [
+  {
+   "category": "空調設備",
+   "name": "天井カセット形エアコン ACP-1",
+   "spec": "室内機",
+   "method": "count",
+   "length_m": null,
+   "width_m": null,
+   "height_m": null,
+   "area1_m2": null,
+   "area2_m2": null,
+   "count": 4,
+   "unit_mass_kg_m": null,
+   "stated_quantity": null,
+   "unit": "台",
+   "price_code": "ME01",
+   "table_no": 1,
+   "design_no": 0,
+   "page": 1,
+   "evidence": "ACP-1 天井カセット形エアコン",
+   "bbox": [
+    338.9,
+    410.0,
+    787.2,
+    721.6
+   ],
+   "confidence": "medium",
+   "note": "平面図の記号ACP-1を数えました。"
+  },
+  {
+   "category": "空調設備",
+   "name": "エアコン室外機",
+   "spec": "",
+   "method": "count",
+   "length_m": null,
+   "width_m": null,
+   "height_m": null,
+   "area1_m2": null,
+   "area2_m2": null,
+   "count": 1,
+   "unit_mass_kg_m": null,
+   "stated_quantity": null,
+   "unit": "台",
+   "price_code": "ME02",
+   "table_no": 2,
+   "design_no": 0,
+   "page": 1,
+   "evidence": "室外機は1台とする",
+   "bbox": [
+    1224.5,
+    382.7,
+    1301.1,
+    481.1
+   ],
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "category": "空調設備",
+   "name": "冷媒管",
+   "spec": "φ9.5/φ15.9 保温共",
+   "method": "length",
+   "length_m": 28.0,
+   "width_m": null,
+   "height_m": null,
+   "area1_m2": null,
+   "area2_m2": null,
+   "count": 1,
+   "unit_mass_kg_m": null,
+   "stated_quantity": null,
+   "unit": "",
+   "price_code": "ME03",
+   "table_no": 3,
+   "design_no": 0,
+   "page": 2,
+   "evidence": "φ9.5/φ15.9 保温共 28.0m",
+   "bbox": [
+    109.3,
+    273.3,
+    1027.7,
+    317.1
+   ],
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "category": "空調設備",
+   "name": "ドレン管",
+   "spec": "VP25",
+   "method": "length",
+   "length_m": 22.0,
+   "width_m": null,
+   "height_m": null,
+   "area1_m2": null,
+   "area2_m2": null,
+   "count": 1,
+   "unit_mass_kg_m": null,
+   "stated_quantity": null,
+   "unit": "",
+   "price_code": "ME04",
+   "table_no": 4,
+   "design_no": 0,
+   "page": 2,
+   "evidence": "VP25 22.0m",
+   "bbox": [
+    109.3,
+    317.1,
+    1027.7,
+    360.8
+   ],
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "category": "換気設備",
+   "name": "全熱交換器 HEX-1",
+   "spec": "",
+   "method": "count",
+   "length_m": null,
+   "width_m": null,
+   "height_m": null,
+   "area1_m2": null,
+   "area2_m2": null,
+   "count": 2,
+   "unit_mass_kg_m": null,
+   "stated_quantity": null,
+   "unit": "台",
+   "price_code": "ME05",
+   "table_no": 5,
+   "design_no": 0,
+   "page": 1,
+   "evidence": "HEX-1 全熱交換器",
+   "bbox": [
+    513.9,
+    448.3,
+    1115.2,
+    508.4
+   ],
+   "confidence": "medium",
+   "note": "平面図の記号HEX-1を数えました。"
+  },
+  {
+   "category": "換気設備",
+   "name": "角ダクト",
+   "spec": "亜鉛鉄板 400×250",
+   "method": "side_area",
+   "length_m": 0.4,
+   "width_m": 0.25,
+   "height_m": 12.0,
+   "area1_m2": null,
+   "area2_m2": null,
+   "count": 1,
+   "unit_mass_kg_m": null,
+   "stated_quantity": null,
+   "unit": "",
+   "price_code": "ME06",
+   "table_no": 6,
+   "design_no": 0,
+   "page": 2,
+   "evidence": "角ダクト 400×250 12.0m",
+   "bbox": [
+    109.3,
+    579.5,
+    1027.7,
+    623.2
+   ],
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "category": "換気設備",
+   "name": "スパイラルダクト",
+   "spec": "φ150",
+   "method": "length",
+   "length_m": 18.0,
+   "width_m": null,
+   "height_m": null,
+   "area1_m2": null,
+   "area2_m2": null,
+   "count": 1,
+   "unit_mass_kg_m": null,
+   "stated_quantity": null,
+   "unit": "",
+   "price_code": "ME07",
+   "table_no": 7,
+   "design_no": 0,
+   "page": 2,
+   "evidence": "スパイラルダクト φ150 18.0m",
+   "bbox": [
+    109.3,
+    535.7,
+    1027.7,
+    579.5
+   ],
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "category": "換気設備",
+   "name": "制気口",
+   "spec": "VHS 200×200",
+   "method": "count",
+   "length_m": null,
+   "width_m": null,
+   "height_m": null,
+   "area1_m2": null,
+   "area2_m2": null,
+   "count": 6,
+   "unit_mass_kg_m": null,
+   "stated_quantity": null,
+   "unit": "個",
+   "price_code": "ME08",
+   "table_no": 8,
+   "design_no": 0,
+   "page": 1,
+   "evidence": "VHS 制気口 VHS 200×200",
+   "bbox": [
+    262.4,
+    363.5,
+    907.5,
+    399.1
+   ],
+   "confidence": "medium",
+   "note": "平面図の記号VHSを数えました。"
+  },
+  {
+   "category": "換気設備",
+   "name": "ダクト保温",
+   "spec": "GW25",
+   "method": "side_area",
+   "length_m": 0.4,
+   "width_m": 0.25,
+   "height_m": 12.0,
+   "area1_m2": null,
+   "area2_m2": null,
+   "count": 1,
+   "unit_mass_kg_m": null,
+   "stated_quantity": null,
+   "unit": "",
+   "price_code": "ME09",
+   "table_no": 9,
+   "design_no": 0,
+   "page": 1,
+   "evidence": "角ダクトは亜鉛鉄板製、GW25で保温する",
+   "bbox": [
+    103.9,
+    1197.2,
+    809.1,
+    1230.0
+   ],
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "category": "給排水設備",
+   "name": "給水管（屋内）",
+   "spec": "HIVP20",
+   "method": "length",
+   "length_m": 18.0,
+   "width_m": null,
+   "height_m": null,
+   "area1_m2": null,
+   "area2_m2": null,
+   "count": 1,
+   "unit_mass_kg_m": null,
+   "stated_quantity": null,
+   "unit": "",
+   "price_code": "ME10",
+   "table_no": 10,
+   "design_no": 0,
+   "page": 2,
+   "evidence": "HIVP20 18.0m",
+   "bbox": [
+    109.3,
+    360.8,
+    1027.7,
+    404.5
+   ],
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "category": "給排水設備",
+   "name": "給水管（地中）",
+   "spec": "HIVP25",
+   "method": "length",
+   "length_m": 12.0,
+   "width_m": null,
+   "height_m": null,
+   "area1_m2": null,
+   "area2_m2": null,
+   "count": 1,
+   "unit_mass_kg_m": null,
+   "stated_quantity": null,
+   "unit": "",
+   "price_code": "ME11",
+   "table_no": 11,
+   "design_no": 0,
+   "page": 2,
+   "evidence": "HIVP25 12.0m",
+   "bbox": [
+    109.3,
+    404.5,
+    1027.7,
+    448.3
+   ],
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "category": "給排水設備",
+   "name": "排水管",
+   "spec": "VP75",
+   "method": "length",
+   "length_m": 14.0,
+   "width_m": null,
+   "height_m": null,
+   "area1_m2": null,
+   "area2_m2": null,
+   "count": 1,
+   "unit_mass_kg_m": null,
+   "stated_quantity": null,
+   "unit": "",
+   "price_code": "ME12",
+   "table_no": 12,
+   "design_no": 0,
+   "page": 2,
+   "evidence": "VP75 14.0m",
+   "bbox": [
+    109.3,
+    448.3,
+    1027.7,
+    492.0
+   ],
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "category": "給排水設備",
+   "name": "排水管",
+   "spec": "VP100",
+   "method": "length",
+   "length_m": 10.0,
+   "width_m": null,
+   "height_m": null,
+   "area1_m2": null,
+   "area2_m2": null,
+   "count": 1,
+   "unit_mass_kg_m": null,
+   "stated_quantity": null,
+   "unit": "",
+   "price_code": "ME13",
+   "table_no": 13,
+   "design_no": 0,
+   "page": 2,
+   "evidence": "VP100 10.0m",
+   "bbox": [
+    109.3,
+    492.0,
+    1027.7,
+    535.7
+   ],
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "category": "衛生器具設備",
+   "name": "大便器",
+   "spec": "洋風 ロータンク",
+   "method": "count",
+   "length_m": null,
+   "width_m": null,
+   "height_m": null,
+   "area1_m2": null,
+   "area2_m2": null,
+   "count": 3,
+   "unit_mass_kg_m": null,
+   "stated_quantity": null,
+   "unit": "組",
+   "price_code": "ME14",
+   "table_no": 14,
+   "design_no": 0,
+   "page": 1,
+   "evidence": "WC 洋風大便器 ロータンク",
+   "bbox": [
+    951.2,
+    568.5,
+    1137.1,
+    645.1
+   ],
+   "confidence": "medium",
+   "note": "平面図の記号WCを数えました。"
+  },
+  {
+   "category": "衛生器具設備",
+   "name": "小便器",
+   "spec": "壁掛形",
+   "method": "count",
+   "length_m": null,
+   "width_m": null,
+   "height_m": null,
+   "area1_m2": null,
+   "area2_m2": null,
+   "count": 2,
+   "unit_mass_kg_m": null,
+   "stated_quantity": null,
+   "unit": "組",
+   "price_code": "ME15",
+   "table_no": 15,
+   "design_no": 0,
+   "page": 1,
+   "evidence": "U 壁掛小便器",
+   "bbox": [
+    1115.2,
+    650.5,
+    1180.8,
+    748.9
+   ],
+   "confidence": "medium",
+   "note": "平面図の記号Uを数えました。"
+  },
+  {
+   "category": "衛生器具設備",
+   "name": "洗面器",
+   "spec": "カウンター形",
+   "method": "count",
+   "length_m": null,
+   "width_m": null,
+   "height_m": null,
+   "area1_m2": null,
+   "area2_m2": null,
+   "count": 3,
+   "unit_mass_kg_m": null,
+   "stated_quantity": null,
+   "unit": "組",
+   "price_code": "ME16",
+   "table_no": 16,
+   "design_no": 0,
+   "page": 1,
+   "evidence": "L カウンター形洗面器",
+   "bbox": [
+    940.3,
+    672.4,
+    994.9,
+    809.1
+   ],
+   "confidence": "medium",
+   "note": "平面図の記号Lを数えました。"
+  },
+  {
+   "category": "給排水設備",
+   "name": "汚水桝",
+   "spec": "塩ビ製 φ150",
+   "method": "count",
+   "length_m": null,
+   "width_m": null,
+   "height_m": null,
+   "area1_m2": null,
+   "area2_m2": null,
+   "count": 2,
+   "unit_mass_kg_m": null,
+   "stated_quantity": null,
+   "unit": "箇所",
+   "price_code": "ME17",
+   "table_no": 17,
+   "design_no": 0,
+   "page": 1,
+   "evidence": "桝 塩ビ製汚水桝 φ150",
+   "bbox": [
+    1224.5,
+    623.2,
+    1312.0,
+    748.9
+   ],
+   "confidence": "medium",
+   "note": "平面図の記号桝を数えました。"
+  }
+ ],
+ "spec_values": [
+  {
+   "rule_id": "M2",
+   "place": "排水管 VP75",
+   "value": 100,
+   "page": 2,
+   "evidence": "VP75は1/100",
+   "bbox": [
+    103.9,
+    1153.5,
+    809.1,
+    1186.3
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "M2",
+   "place": "排水管 VP100",
+   "value": 100,
+   "page": 2,
+   "evidence": "VP100は1/100",
+   "bbox": [
+    103.9,
+    1153.5,
+    809.1,
+    1186.3
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "M5",
+   "place": "給水管 車両道路",
+   "value": 600,
+   "page": 2,
+   "evidence": "車両道路 600mm",
+   "bbox": [
+    103.9,
+    1186.3,
+    809.1,
+    1219.1
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "M6",
+   "place": "給水管 その他",
+   "value": 300,
+   "page": 2,
+   "evidence": "その他 300mm",
+   "bbox": [
+    103.9,
+    1186.3,
+    809.1,
+    1219.1
+   ],
+   "note": ""
+  }
+ ],
+ "warnings": [
+  "給水管の掘削・埋戻しと、舗装復旧の記載がないため、含めていません。",
+  "管の継手と支持金物は、管の単価に含まれるか確認してください。"
+ ]
+}

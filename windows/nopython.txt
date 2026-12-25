@@ -1,0 +1,6 @@
+
+  Python 3.11 以上が見つかりません。
+
+  1. https://www.python.org/downloads/ から Python を入手して、インストールしてください。
+     途中の画面に「Add python.exe to PATH」があれば、チェックを付けてください。
+  2. この画面を閉じて、もう一度 start.bat を実行してください。

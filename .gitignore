@@ -1,0 +1,8 @@
+.venv/
+.venv-win/
+__pycache__/
+.pytest_cache/
+.env
+.env.txt
+dist/
+*.xlsx

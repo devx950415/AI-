@@ -1,0 +1,632 @@
+{
+ "field": "electrical",
+ "drawing_title": "1階 電灯コンセント平面図、配管配線表",
+ "scale": "1/100, 1/30",
+ "summary": "事務所1階の電灯、コンセント、幹線、地中管路の図面です。",
+ "quantity_table": [
+  {
+   "no": 1,
+   "name": "LED照明器具 A",
+   "spec": "40形 埋込形",
+   "quantity": 24.0,
+   "unit": "台",
+   "page": 2,
+   "bbox": [
+    1175.3,
+    264.6,
+    1995.3,
+    299.6
+   ]
+  },
+  {
+   "no": 2,
+   "name": "ダウンライト B",
+   "spec": "LED 100形",
+   "quantity": 6.0,
+   "unit": "台",
+   "page": 2,
+   "bbox": [
+    1175.3,
+    299.6,
+    1995.3,
+    334.6
+   ]
+  },
+  {
+   "no": 3,
+   "name": "コンセント",
+   "spec": "2P15A×2 接地極付",
+   "quantity": 14.0,
+   "unit": "個",
+   "page": 2,
+   "bbox": [
+    1175.3,
+    334.6,
+    1995.3,
+    369.5
+   ]
+  },
+  {
+   "no": 4,
+   "name": "スイッチ",
+   "spec": "1P15A",
+   "quantity": 4.0,
+   "unit": "個",
+   "page": 2,
+   "bbox": [
+    1175.3,
+    369.5,
+    1995.3,
+    404.5
+   ]
+  },
+  {
+   "no": 5,
+   "name": "電灯分電盤 L-1",
+   "spec": "",
+   "quantity": 1.0,
+   "unit": "面",
+   "page": 2,
+   "bbox": [
+    1175.3,
+    404.5,
+    1995.3,
+    439.5
+   ]
+  },
+  {
+   "no": 6,
+   "name": "幹線ケーブル",
+   "spec": "EM-CET38",
+   "quantity": 35.0,
+   "unit": "m",
+   "page": 2,
+   "bbox": [
+    1175.3,
+    439.5,
+    1995.3,
+    474.5
+   ]
+  },
+  {
+   "no": 7,
+   "name": "幹線配管",
+   "spec": "GP54",
+   "quantity": 28.0,
+   "unit": "m",
+   "page": 2,
+   "bbox": [
+    1175.3,
+    474.5,
+    1995.3,
+    509.5
+   ]
+  },
+  {
+   "no": 8,
+   "name": "配線",
+   "spec": "EM-EEF2.0-3C",
+   "quantity": 168.0,
+   "unit": "m",
+   "page": 2,
+   "bbox": [
+    1175.3,
+    509.5,
+    1995.3,
+    544.5
+   ]
+  },
+  {
+   "no": 9,
+   "name": "配線",
+   "spec": "EM-EEF1.6-2C",
+   "quantity": 240.0,
+   "unit": "m",
+   "page": 2,
+   "bbox": [
+    1175.3,
+    544.5,
+    1995.3,
+    579.5
+   ]
+  },
+  {
+   "no": 10,
+   "name": "ケーブルラック",
+   "spec": "鋼製 W=300",
+   "quantity": 16.0,
+   "unit": "m",
+   "page": 2,
+   "bbox": [
+    1175.3,
+    579.5,
+    1995.3,
+    614.5
+   ]
+  },
+  {
+   "no": 11,
+   "name": "地中管路",
+   "spec": "FEP50",
+   "quantity": 22.0,
+   "unit": "m",
+   "page": 2,
+   "bbox": [
+    1175.3,
+    614.5,
+    1995.3,
+    649.4
+   ]
+  },
+  {
+   "no": 12,
+   "name": "管路掘削",
+   "spec": "",
+   "quantity": 7.7,
+   "unit": "m3",
+   "page": 2,
+   "bbox": [
+    1175.3,
+    649.4,
+    1995.3,
+    684.4
+   ]
+  },
+  {
+   "no": 13,
+   "name": "ハンドホール",
+   "spec": "600×600×900",
+   "quantity": 1.0,
+   "unit": "基",
+   "page": 2,
+   "bbox": [
+    1175.3,
+    684.4,
+    1995.3,
+    719.4
+   ]
+  },
+  {
+   "no": 14,
+   "name": "接地極",
+   "spec": "D種",
+   "quantity": 1.0,
+   "unit": "箇所",
+   "page": 2,
+   "bbox": [
+    1175.3,
+    719.4,
+    1995.3,
+    754.4
+   ]
+  }
+ ],
+ "items": [
+  {
+   "category": "電灯設備",
+   "name": "LED照明器具 A",
+   "spec": "40形 埋込形",
+   "method": "count",
+   "length_m": null,
+   "width_m": null,
+   "height_m": null,
+   "area1_m2": null,
+   "area2_m2": null,
+   "count": 24,
+   "unit_mass_kg_m": null,
+   "stated_quantity": null,
+   "unit": "台",
+   "price_code": "EL01",
+   "table_no": 1,
+   "design_no": 0,
+   "page": 1,
+   "evidence": "A LED照明器具 40形 埋込形",
+   "bbox": [
+    240.5,
+    328.0,
+    907.5,
+    787.2
+   ],
+   "confidence": "medium",
+   "note": "平面図の記号Aを数えました。"
+  },
+  {
+   "category": "電灯設備",
+   "name": "ダウンライト B",
+   "spec": "LED 100形",
+   "method": "count",
+   "length_m": null,
+   "width_m": null,
+   "height_m": null,
+   "area1_m2": null,
+   "area2_m2": null,
+   "count": 6,
+   "unit_mass_kg_m": null,
+   "stated_quantity": null,
+   "unit": "台",
+   "price_code": "EL02",
+   "table_no": 2,
+   "design_no": 0,
+   "page": 1,
+   "evidence": "B ダウンライト LED 100形",
+   "bbox": [
+    951.2,
+    612.3,
+    1191.7,
+    748.9
+   ],
+   "confidence": "medium",
+   "note": "平面図の記号Bを数えました。"
+  },
+  {
+   "category": "コンセント設備",
+   "name": "コンセント",
+   "spec": "2P15A×2 接地極付",
+   "method": "count",
+   "length_m": null,
+   "width_m": null,
+   "height_m": null,
+   "area1_m2": null,
+   "area2_m2": null,
+   "count": 14,
+   "unit_mass_kg_m": null,
+   "stated_quantity": null,
+   "unit": "個",
+   "price_code": "EL03",
+   "table_no": 3,
+   "design_no": 0,
+   "page": 1,
+   "evidence": "2E コンセント 2P15A×2 接地極付",
+   "bbox": [
+    218.7,
+    284.3,
+    1202.7,
+    830.9
+   ],
+   "confidence": "medium",
+   "note": "平面図の記号2Eを数えました。"
+  },
+  {
+   "category": "電灯設備",
+   "name": "スイッチ",
+   "spec": "1P15A",
+   "method": "count",
+   "length_m": null,
+   "width_m": null,
+   "height_m": null,
+   "area1_m2": null,
+   "area2_m2": null,
+   "count": 4,
+   "unit_mass_kg_m": null,
+   "stated_quantity": null,
+   "unit": "個",
+   "price_code": "EL04",
+   "table_no": 4,
+   "design_no": 0,
+   "page": 1,
+   "evidence": "S スイッチ 1P15A",
+   "bbox": [
+    218.7,
+    284.3,
+    1202.7,
+    830.9
+   ],
+   "confidence": "medium",
+   "note": "平面図の記号Sを数えました。"
+  },
+  {
+   "category": "幹線設備",
+   "name": "電灯分電盤 L-1",
+   "spec": "",
+   "method": "count",
+   "length_m": null,
+   "width_m": null,
+   "height_m": null,
+   "area1_m2": null,
+   "area2_m2": null,
+   "count": 1,
+   "unit_mass_kg_m": null,
+   "stated_quantity": null,
+   "unit": "面",
+   "price_code": "EL05",
+   "table_no": 5,
+   "design_no": 0,
+   "page": 1,
+   "evidence": "L-1 電灯分電盤 1面",
+   "bbox": [
+    1339.3,
+    502.9,
+    2115.6,
+    546.7
+   ],
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "category": "幹線設備",
+   "name": "幹線ケーブル",
+   "spec": "EM-CET38",
+   "method": "length",
+   "length_m": 35.0,
+   "width_m": null,
+   "height_m": null,
+   "area1_m2": null,
+   "area2_m2": null,
+   "count": 1,
+   "unit_mass_kg_m": null,
+   "stated_quantity": null,
+   "unit": "",
+   "price_code": "EL06",
+   "table_no": 6,
+   "design_no": 0,
+   "page": 2,
+   "evidence": "EM-CET38 35.0m",
+   "bbox": [
+    109.3,
+    273.3,
+    1027.7,
+    317.1
+   ],
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "category": "幹線設備",
+   "name": "幹線配管",
+   "spec": "GP54",
+   "method": "length",
+   "length_m": 28.0,
+   "width_m": null,
+   "height_m": null,
+   "area1_m2": null,
+   "area2_m2": null,
+   "count": 1,
+   "unit_mass_kg_m": null,
+   "stated_quantity": null,
+   "unit": "",
+   "price_code": "EL07",
+   "table_no": 7,
+   "design_no": 0,
+   "page": 2,
+   "evidence": "GP54 28.0m",
+   "bbox": [
+    109.3,
+    317.1,
+    1027.7,
+    360.8
+   ],
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "category": "配線",
+   "name": "配線",
+   "spec": "EM-EEF2.0-3C",
+   "method": "length",
+   "length_m": 186.0,
+   "width_m": null,
+   "height_m": null,
+   "area1_m2": null,
+   "area2_m2": null,
+   "count": 1,
+   "unit_mass_kg_m": null,
+   "stated_quantity": null,
+   "unit": "",
+   "price_code": "EL08",
+   "table_no": 8,
+   "design_no": 0,
+   "page": 2,
+   "evidence": "EM-EEF2.0-3C 186.0m",
+   "bbox": [
+    109.3,
+    360.8,
+    1027.7,
+    404.5
+   ],
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "category": "配線",
+   "name": "配線",
+   "spec": "EM-EEF1.6-2C",
+   "method": "length",
+   "length_m": 240.0,
+   "width_m": null,
+   "height_m": null,
+   "area1_m2": null,
+   "area2_m2": null,
+   "count": 1,
+   "unit_mass_kg_m": null,
+   "stated_quantity": null,
+   "unit": "",
+   "price_code": "EL09",
+   "table_no": 9,
+   "design_no": 0,
+   "page": 2,
+   "evidence": "EM-EEF1.6-2C 240.0m",
+   "bbox": [
+    109.3,
+    404.5,
+    1027.7,
+    448.3
+   ],
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "category": "配線",
+   "name": "ケーブルラック",
+   "spec": "鋼製 W=300",
+   "method": "length",
+   "length_m": 16.0,
+   "width_m": null,
+   "height_m": null,
+   "area1_m2": null,
+   "area2_m2": null,
+   "count": 1,
+   "unit_mass_kg_m": null,
+   "stated_quantity": null,
+   "unit": "",
+   "price_code": "EL10",
+   "table_no": 10,
+   "design_no": 0,
+   "page": 2,
+   "evidence": "鋼製 W=300 16.0m",
+   "bbox": [
+    109.3,
+    448.3,
+    1027.7,
+    492.0
+   ],
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "category": "構内配電線路",
+   "name": "地中管路",
+   "spec": "FEP50",
+   "method": "length",
+   "length_m": 22.0,
+   "width_m": null,
+   "height_m": null,
+   "area1_m2": null,
+   "area2_m2": null,
+   "count": 1,
+   "unit_mass_kg_m": null,
+   "stated_quantity": null,
+   "unit": "",
+   "price_code": "EL11",
+   "table_no": 11,
+   "design_no": 0,
+   "page": 2,
+   "evidence": "FEP50 22.0m",
+   "bbox": [
+    109.3,
+    492.0,
+    1027.7,
+    535.7
+   ],
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "category": "構内配電線路",
+   "name": "管路掘削",
+   "spec": "",
+   "method": "volume",
+   "length_m": 22.0,
+   "width_m": 0.5,
+   "height_m": 0.7,
+   "area1_m2": null,
+   "area2_m2": null,
+   "count": 1,
+   "unit_mass_kg_m": null,
+   "stated_quantity": null,
+   "unit": "",
+   "price_code": "EX01",
+   "table_no": 12,
+   "design_no": 0,
+   "page": 2,
+   "evidence": "幅500、深さ700 / FEP50 L=22.0m",
+   "bbox": [
+    218.7,
+    738.0,
+    546.7,
+    934.8
+   ],
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "category": "構内配電線路",
+   "name": "ハンドホール",
+   "spec": "600×600×900",
+   "method": "count",
+   "length_m": null,
+   "width_m": null,
+   "height_m": null,
+   "area1_m2": null,
+   "area2_m2": null,
+   "count": 1,
+   "unit_mass_kg_m": null,
+   "stated_quantity": null,
+   "unit": "基",
+   "price_code": "EL13",
+   "table_no": 13,
+   "design_no": 0,
+   "page": 2,
+   "evidence": "ハンドホール 600×600×900 1基",
+   "bbox": [
+    481.1,
+    738.0,
+    792.7,
+    956.7
+   ],
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "category": "接地",
+   "name": "接地極",
+   "spec": "D種",
+   "method": "count",
+   "length_m": null,
+   "width_m": null,
+   "height_m": null,
+   "area1_m2": null,
+   "area2_m2": null,
+   "count": 1,
+   "unit_mass_kg_m": null,
+   "stated_quantity": null,
+   "unit": "箇所",
+   "price_code": "EL12",
+   "table_no": 14,
+   "design_no": 0,
+   "page": 2,
+   "evidence": "接地極 D種 1箇所",
+   "bbox": [
+    841.9,
+    727.1,
+    1093.3,
+    978.5
+   ],
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "spec_values": [
+  {
+   "rule_id": "E1",
+   "place": "接地極 D種",
+   "value": 0.75,
+   "page": 2,
+   "evidence": "接地極（D種）は、上端の深さを地表面下0.75mとする",
+   "bbox": [
+    103.9,
+    1158.9,
+    809.1,
+    1191.7
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "E2",
+   "place": "ケーブルラック",
+   "value": 2.0,
+   "page": 2,
+   "evidence": "ケーブルラックは鋼製とし、水平支持間隔は2.0mとする",
+   "bbox": [
+    103.9,
+    1126.1,
+    809.1,
+    1158.9
+   ],
+   "note": ""
+  }
+ ],
+ "warnings": [
+  "埋戻しと舗装復旧の記載がないため、含めていません。",
+  "電線の余長と立ち上がりは、配管配線表の長さに含まれるか確認してください。"
+ ]
+}

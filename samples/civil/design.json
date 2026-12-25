@@ -1,0 +1,702 @@
+{
+ "field": "civil",
+ "drawing_title": "平面図・標準横断図、土量計算表",
+ "scale": "1/250, 1/50, 1/30",
+ "summary": "延長40mの道路改良の図面です。土工、舗装、U型側溝、重力式擁壁があります。",
+ "quantity_table": [
+  {
+   "no": 1,
+   "name": "掘削",
+   "spec": "バックホウ 土砂",
+   "quantity": 160.0,
+   "unit": "m3",
+   "page": 2,
+   "bbox": [
+    1093.3,
+    264.6,
+    2000.8,
+    299.6
+   ]
+  },
+  {
+   "no": 2,
+   "name": "路体盛土",
+   "spec": "",
+   "quantity": 54.0,
+   "unit": "m3",
+   "page": 2,
+   "bbox": [
+    1093.3,
+    299.6,
+    2000.8,
+    334.6
+   ]
+  },
+  {
+   "no": 3,
+   "name": "下層路盤",
+   "spec": "RC-40 t=200",
+   "quantity": 252.0,
+   "unit": "m2",
+   "page": 2,
+   "bbox": [
+    1093.3,
+    334.6,
+    2000.8,
+    369.5
+   ]
+  },
+  {
+   "no": 4,
+   "name": "上層路盤",
+   "spec": "M-30 t=150",
+   "quantity": 244.0,
+   "unit": "m2",
+   "page": 2,
+   "bbox": [
+    1093.3,
+    369.5,
+    2000.8,
+    404.5
+   ]
+  },
+  {
+   "no": 5,
+   "name": "表層",
+   "spec": "密粒度アスファルト混合物(20) t=50",
+   "quantity": 240.0,
+   "unit": "m2",
+   "page": 2,
+   "bbox": [
+    1093.3,
+    404.5,
+    2000.8,
+    439.5
+   ]
+  },
+  {
+   "no": 6,
+   "name": "U型側溝",
+   "spec": "300×300",
+   "quantity": 40.0,
+   "unit": "m",
+   "page": 2,
+   "bbox": [
+    1093.3,
+    439.5,
+    2000.8,
+    474.5
+   ]
+  },
+  {
+   "no": 7,
+   "name": "集水桝",
+   "spec": "500×500×800",
+   "quantity": 2.0,
+   "unit": "基",
+   "page": 2,
+   "bbox": [
+    1093.3,
+    474.5,
+    2000.8,
+    509.5
+   ]
+  },
+  {
+   "no": 8,
+   "name": "重力式擁壁コンクリート",
+   "spec": "18-8-40",
+   "quantity": 42.0,
+   "unit": "m3",
+   "page": 2,
+   "bbox": [
+    1093.3,
+    509.5,
+    2000.8,
+    544.5
+   ]
+  },
+  {
+   "no": 9,
+   "name": "擁壁型枠",
+   "spec": "",
+   "quantity": 126.7,
+   "unit": "m2",
+   "page": 2,
+   "bbox": [
+    1093.3,
+    544.5,
+    2000.8,
+    579.5
+   ]
+  },
+  {
+   "no": 10,
+   "name": "基礎砕石",
+   "spec": "RC-40 t=150",
+   "quantity": 7.2,
+   "unit": "m3",
+   "page": 2,
+   "bbox": [
+    1093.3,
+    579.5,
+    2000.8,
+    614.5
+   ]
+  },
+  {
+   "no": 11,
+   "name": "水抜きパイプ",
+   "spec": "VP50",
+   "quantity": 20.0,
+   "unit": "本",
+   "page": 2,
+   "bbox": [
+    1093.3,
+    614.5,
+    2000.8,
+    649.4
+   ]
+  },
+  {
+   "no": 12,
+   "name": "外側線",
+   "spec": "実線 W=150",
+   "quantity": 80.0,
+   "unit": "m",
+   "page": 2,
+   "bbox": [
+    1093.3,
+    649.4,
+    2000.8,
+    684.4
+   ]
+  }
+ ],
+ "items": [
+  {
+   "category": "土工",
+   "name": "掘削 No.0〜No.1",
+   "spec": "バックホウ 土砂",
+   "method": "section",
+   "length_m": 20.0,
+   "width_m": null,
+   "height_m": null,
+   "area1_m2": 3.2,
+   "area2_m2": 4.0,
+   "count": 1,
+   "unit_mass_kg_m": null,
+   "stated_quantity": null,
+   "unit": "",
+   "price_code": "EX11",
+   "table_no": 1,
+   "design_no": 0,
+   "page": 2,
+   "evidence": "No.0 3.20 / No.1 4.00 距離 20.000",
+   "bbox": [
+    109.3,
+    317.1,
+    918.4,
+    360.8
+   ],
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "category": "土工",
+   "name": "掘削 No.1〜No.2",
+   "spec": "バックホウ 土砂",
+   "method": "section",
+   "length_m": 20.0,
+   "width_m": null,
+   "height_m": null,
+   "area1_m2": 4.0,
+   "area2_m2": 3.6,
+   "count": 1,
+   "unit_mass_kg_m": null,
+   "stated_quantity": null,
+   "unit": "",
+   "price_code": "EX11",
+   "table_no": 1,
+   "design_no": 0,
+   "page": 2,
+   "evidence": "No.1 4.00 / No.2 3.60 距離 20.000",
+   "bbox": [
+    109.3,
+    360.8,
+    918.4,
+    404.5
+   ],
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "category": "土工",
+   "name": "路体盛土 No.0〜No.1",
+   "spec": "",
+   "method": "section",
+   "length_m": 20.0,
+   "width_m": null,
+   "height_m": null,
+   "area1_m2": 1.2,
+   "area2_m2": 1.6,
+   "count": 1,
+   "unit_mass_kg_m": null,
+   "stated_quantity": null,
+   "unit": "",
+   "price_code": "EX12",
+   "table_no": 2,
+   "design_no": 0,
+   "page": 2,
+   "evidence": "No.0 1.20 / No.1 1.60 距離 20.000",
+   "bbox": [
+    109.3,
+    317.1,
+    918.4,
+    360.8
+   ],
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "category": "土工",
+   "name": "路体盛土 No.1〜No.2",
+   "spec": "",
+   "method": "section",
+   "length_m": 20.0,
+   "width_m": null,
+   "height_m": null,
+   "area1_m2": 1.6,
+   "area2_m2": 1.0,
+   "count": 1,
+   "unit_mass_kg_m": null,
+   "stated_quantity": null,
+   "unit": "",
+   "price_code": "EX12",
+   "table_no": 2,
+   "design_no": 0,
+   "page": 2,
+   "evidence": "No.1 1.60 / No.2 1.00 距離 20.000",
+   "bbox": [
+    109.3,
+    360.8,
+    918.4,
+    404.5
+   ],
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "category": "舗装工",
+   "name": "下層路盤",
+   "spec": "RC-40 t=200",
+   "method": "area",
+   "length_m": 40.0,
+   "width_m": 6.3,
+   "height_m": null,
+   "area1_m2": null,
+   "area2_m2": null,
+   "count": 1,
+   "unit_mass_kg_m": null,
+   "stated_quantity": null,
+   "unit": "",
+   "price_code": "PV02",
+   "table_no": 3,
+   "design_no": 0,
+   "page": 1,
+   "evidence": "RC-40 t=200 / 幅 6,300",
+   "bbox": [
+    1312.0,
+    240.5,
+    2022.7,
+    645.1
+   ],
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "category": "舗装工",
+   "name": "上層路盤",
+   "spec": "M-30 t=150",
+   "method": "area",
+   "length_m": 40.0,
+   "width_m": 6.1,
+   "height_m": null,
+   "area1_m2": null,
+   "area2_m2": null,
+   "count": 1,
+   "unit_mass_kg_m": null,
+   "stated_quantity": null,
+   "unit": "",
+   "price_code": "PV03",
+   "table_no": 4,
+   "design_no": 0,
+   "page": 1,
+   "evidence": "M-30 t=150 / 幅 6,100",
+   "bbox": [
+    1312.0,
+    240.5,
+    2022.7,
+    645.1
+   ],
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "category": "舗装工",
+   "name": "表層",
+   "spec": "密粒度アスファルト混合物(20) t=50",
+   "method": "area",
+   "length_m": 40.0,
+   "width_m": 6.0,
+   "height_m": null,
+   "area1_m2": null,
+   "area2_m2": null,
+   "count": 1,
+   "unit_mass_kg_m": null,
+   "stated_quantity": null,
+   "unit": "",
+   "price_code": "PV01",
+   "table_no": 5,
+   "design_no": 0,
+   "page": 1,
+   "evidence": "密粒度アスファルト混合物(20) t=50 / 幅 6,000",
+   "bbox": [
+    1312.0,
+    240.5,
+    2022.7,
+    645.1
+   ],
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "category": "排水工",
+   "name": "U型側溝",
+   "spec": "300×300",
+   "method": "length",
+   "length_m": 40.0,
+   "width_m": null,
+   "height_m": null,
+   "area1_m2": null,
+   "area2_m2": null,
+   "count": 1,
+   "unit_mass_kg_m": null,
+   "stated_quantity": null,
+   "unit": "",
+   "price_code": "DR01",
+   "table_no": 6,
+   "design_no": 0,
+   "page": 1,
+   "evidence": "U型側溝 300×300 L=40.000m",
+   "bbox": [
+    164.0,
+    524.8,
+    1038.7,
+    617.7
+   ],
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "category": "排水工",
+   "name": "集水桝",
+   "spec": "500×500×800",
+   "method": "count",
+   "length_m": null,
+   "width_m": null,
+   "height_m": null,
+   "area1_m2": null,
+   "area2_m2": null,
+   "count": 2,
+   "unit_mass_kg_m": null,
+   "stated_quantity": null,
+   "unit": "基",
+   "price_code": "DR02",
+   "table_no": 7,
+   "design_no": 0,
+   "page": 2,
+   "evidence": "集水桝 500×500×800 2基",
+   "bbox": [
+    109.3,
+    546.7,
+    918.4,
+    590.4
+   ],
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "category": "擁壁工",
+   "name": "重力式擁壁コンクリート",
+   "spec": "18-8-40",
+   "method": "section",
+   "length_m": 40.0,
+   "width_m": null,
+   "height_m": null,
+   "area1_m2": 1.05,
+   "area2_m2": null,
+   "count": 1,
+   "unit_mass_kg_m": null,
+   "stated_quantity": null,
+   "unit": "",
+   "price_code": "RW01",
+   "table_no": 8,
+   "design_no": 0,
+   "page": 1,
+   "evidence": "断面積 A=1.050 m² / L=40.000m",
+   "bbox": [
+    1197.2,
+    787.2,
+    1940.7,
+    1224.5
+   ],
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "category": "擁壁工",
+   "name": "擁壁型枠 前面",
+   "spec": "",
+   "method": "area",
+   "length_m": 40.0,
+   "width_m": 1.5,
+   "height_m": null,
+   "area1_m2": null,
+   "area2_m2": null,
+   "count": 1,
+   "unit_mass_kg_m": null,
+   "stated_quantity": null,
+   "unit": "",
+   "price_code": "FW02",
+   "table_no": 9,
+   "design_no": 0,
+   "page": 1,
+   "evidence": "前面：鉛直 H=1,500",
+   "bbox": [
+    1197.2,
+    787.2,
+    1940.7,
+    1224.5
+   ],
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "category": "擁壁工",
+   "name": "擁壁型枠 背面",
+   "spec": "",
+   "method": "area",
+   "length_m": 40.0,
+   "width_m": 1.616,
+   "height_m": null,
+   "area1_m2": null,
+   "area2_m2": null,
+   "count": 1,
+   "unit_mass_kg_m": null,
+   "stated_quantity": null,
+   "unit": "",
+   "price_code": "FW02",
+   "table_no": 9,
+   "design_no": 0,
+   "page": 1,
+   "evidence": "背面：斜長 1,616",
+   "bbox": [
+    1197.2,
+    787.2,
+    1940.7,
+    1224.5
+   ],
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "category": "擁壁工",
+   "name": "擁壁型枠 妻面",
+   "spec": "",
+   "method": "area",
+   "length_m": 1.5,
+   "width_m": 0.7,
+   "height_m": null,
+   "area1_m2": null,
+   "area2_m2": null,
+   "count": 2,
+   "unit_mass_kg_m": null,
+   "stated_quantity": null,
+   "unit": "",
+   "price_code": "FW02",
+   "table_no": 9,
+   "design_no": 0,
+   "page": 1,
+   "evidence": "400 / 1,000 / 1,500",
+   "bbox": [
+    1197.2,
+    787.2,
+    1940.7,
+    1224.5
+   ],
+   "confidence": "medium",
+   "note": "平均幅：(0.4+1.0)÷2＝0.7。両端の2面です。"
+  },
+  {
+   "category": "擁壁工",
+   "name": "基礎砕石",
+   "spec": "RC-40 t=150",
+   "method": "volume",
+   "length_m": 40.0,
+   "width_m": 1.2,
+   "height_m": 0.15,
+   "area1_m2": null,
+   "area2_m2": null,
+   "count": 1,
+   "unit_mass_kg_m": null,
+   "stated_quantity": null,
+   "unit": "",
+   "price_code": "GR01",
+   "table_no": 10,
+   "design_no": 0,
+   "page": 1,
+   "evidence": "基礎砕石 RC-40 t=150 幅1,200",
+   "bbox": [
+    1197.2,
+    787.2,
+    1940.7,
+    1224.5
+   ],
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "category": "擁壁工",
+   "name": "水抜きパイプ",
+   "spec": "VP50",
+   "method": "count",
+   "length_m": null,
+   "width_m": null,
+   "height_m": null,
+   "area1_m2": null,
+   "area2_m2": null,
+   "count": 20,
+   "unit_mass_kg_m": null,
+   "stated_quantity": null,
+   "unit": "本",
+   "price_code": "DP01",
+   "table_no": 11,
+   "design_no": 0,
+   "page": 1,
+   "evidence": "水抜きパイプ VP50 @2.0m 計20本",
+   "bbox": [
+    1197.2,
+    787.2,
+    1940.7,
+    1224.5
+   ],
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "category": "区画線工",
+   "name": "外側線",
+   "spec": "実線 W=150",
+   "method": "length",
+   "length_m": 40.0,
+   "width_m": null,
+   "height_m": null,
+   "area1_m2": null,
+   "area2_m2": null,
+   "count": 2,
+   "unit_mass_kg_m": null,
+   "stated_quantity": null,
+   "unit": "",
+   "price_code": "MK01",
+   "table_no": 12,
+   "design_no": 0,
+   "page": 2,
+   "evidence": "外側線 実線 W=150 40.000m×2本",
+   "bbox": [
+    109.3,
+    590.4,
+    918.4,
+    634.1
+   ],
+   "confidence": "high",
+   "note": ""
+  }
+ ],
+ "spec_values": [
+  {
+   "rule_id": "C2",
+   "place": "擁壁コンクリート",
+   "value": 60,
+   "page": 1,
+   "evidence": "擁壁コンクリートの水セメント比：60%以下",
+   "bbox": [
+    103.9,
+    1131.6,
+    809.1,
+    1164.4
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "C3",
+   "place": "下層路盤",
+   "value": 200,
+   "page": 1,
+   "evidence": "下層路盤は RC-40 t=200 を1層で仕上げる",
+   "bbox": [
+    103.9,
+    1164.4,
+    809.1,
+    1197.2
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "C4",
+   "place": "上層路盤",
+   "value": 150,
+   "page": 1,
+   "evidence": "上層路盤は M-30 t=150 を1層で仕上げる",
+   "bbox": [
+    103.9,
+    1197.2,
+    809.1,
+    1230.0
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "C5",
+   "place": "表層",
+   "value": 50,
+   "page": 1,
+   "evidence": "表層は 密粒度アスファルト混合物(20) t=50 を1層で仕上げる",
+   "bbox": [
+    103.9,
+    1230.0,
+    809.1,
+    1262.8
+   ],
+   "note": ""
+  },
+  {
+   "rule_id": "C7",
+   "place": "路体盛土",
+   "value": null,
+   "page": 2,
+   "evidence": "",
+   "bbox": [
+    109.3,
+    229.6,
+    918.4,
+    273.3
+   ],
+   "note": "路体盛土の一層の仕上り厚の記載がありません。"
+  }
+ ],
+ "warnings": [
+  "残土処分は、土量変化率と処分先の記載がないため、含めていません。",
+  "擁壁の目地材と伸縮目地の間隔の記載がありません。"
+ ]
+}

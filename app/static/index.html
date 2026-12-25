@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI積算 テスト版</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css?v={{v}}">
+</head>
+<body>
+<p class="stale" id="stale" role="alert" hidden><b>アプリの起動し直しが必要です。</b>プログラムが更新されましたが、古いまま動いています。起動時に開いた黒い画面を閉じ、もう一度起動してから、このページを読み込み直してください。</p>
+<header class="bar" id="bar">
+  <h1>AI積算<small>テスト版</small></h1>
+  <div class="bar-title" id="barTitle" hidden><h2 id="drawingTitle" tabindex="-1"></h2><p id="drawingInfo"></p></div>
+  <div class="bar-actions">
+    <button class="btn" id="resume" type="button" hidden>作業中の図面に戻る</button>
+    <button class="btn" id="restart" type="button" hidden>別の図面を開く</button>
+    <button class="btn" id="excel" type="button" hidden>Excelに出力</button>
+  </div>
+</header>
+
+<main id="start" class="start">
+  <div class="headline">
+    <h2>図面から、<em>数量</em>と<em>金額</em>を一気に。</h2>
+    <p>設計図と施工図を読み取って数量を拾い、2つの違い、仕様書の基準、実際の見積まで確かめます。</p>
+  </div>
+  <section id="readSection">
+    <h2>手元の図面を読み取る</h2>
+    <p class="lead">設計図と施工図のPDFを入れてください。どちらか1つでも使えます。</p>
+    <p class="notice" id="noAi" hidden>AIの接続設定がまだのため、手元の図面は読み取れません。READMEの「AIの認証」の手順で設定し、アプリを起動し直すと使えます。</p>
+    <form id="upload">
+      <fieldset id="uploadSet">
+        <legend class="sr">読み取るPDF</legend>
+        <div class="slots">
+          <div class="slot" id="slotDesign">
+            <div class="slot-pick">
+              <input type="file" id="fileDesign" class="sr" accept="application/pdf,.pdf" aria-label="設計図のPDFを選ぶ">
+              <label class="btn primary" for="fileDesign" id="pickDesign">PDFを選ぶ</label>
+              <button class="link" id="clearDesign" type="button" hidden>外す</button>
+              <p class="slot-hint">ここにファイルを置いても選べます</p>
+              <p class="slot-error" id="errorDesign" role="alert" hidden></p>
+            </div>
+            <dl class="titleblock"><dt>図面</dt><dd>設計図</dd><dt>ファイル</dt><dd id="nameDesign">未選択</dd><dt>用途</dt><dd>数量の拾い出し、数量表との照合</dd></dl>
+          </div>
+          <div class="slot" id="slotConstruction">
+            <div class="slot-pick">
+              <input type="file" id="fileConstruction" class="sr" accept="application/pdf,.pdf" aria-label="施工図のPDFを選ぶ">
+              <label class="btn primary" for="fileConstruction" id="pickConstruction">PDFを選ぶ</label>
+              <button class="link" id="clearConstruction" type="button" hidden>外す</button>
+              <p class="slot-hint">ここにファイルを置いても選べます</p>
+              <p class="slot-error" id="errorConstruction" role="alert" hidden></p>
+            </div>
+            <dl class="titleblock"><dt>図面</dt><dd>施工図</dd><dt>ファイル</dt><dd id="nameConstruction">未選択</dd><dt>用途</dt><dd>設計図との違いの確認</dd></dl>
+          </div>
+        </div>
+        <p class="hint">PDFはそれぞれ10ページ、30MBまで。読み取りのため、図面をAnthropic社のAI（Claude）に送信します。</p>
+        <details class="settings"><summary>読み取り設定<span id="settingsNote"></span></summary>
+          <div class="settings-body">
+            <label class="field"><span>分野</span><select id="field"><option value="">自動で判断</option></select></label>
+            <label class="field grow"><span>補足</span><textarea id="instructions" rows="2" maxlength="4000" placeholder="例：基礎工事だけを拾ってください。余掘りは片側500mmです。"></textarea></label>
+          </div>
+        </details>
+        <div class="submit">
+          <button class="btn primary large" id="analyze" type="submit" disabled>読み取りを始める</button>
+          <p class="error" id="readError" role="alert" hidden></p>
+        </div>
+      </fieldset>
+    </form>
+  </section>
+
+  <section id="sampleSection">
+    <div class="section-head">
+      <h2>サンプル図面で試す</h2>
+      <p class="lead">架空の工事の設計図・施工図・見積書です。読み取り結果は用意済みで、AIは使いません。</p>
+    </div>
+    <div class="posters" id="samples" role="radiogroup" aria-label="サンプルの分野"></div>
+    <div class="poster-body" id="sampleBody">
+      <img id="samplePreview" class="paper" alt="">
+      <div class="placard">
+        <h3 id="sampleTitle"></h3>
+        <p id="sampleText"></p>
+        <button class="btn primary large" id="openSample" type="button">この図面を開く</button>
+        <p class="error" id="sampleError" role="alert" hidden></p>
+        <p class="files" id="sampleFiles"></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<main id="progress" class="progress" hidden>
+  <div class="progress-card">
+  <h2 id="progressTitle" tabindex="-1">図面を読み取っています</h2>
+  <p class="lead" id="progressFiles"></p>
+  <ol class="steps" id="steps"></ol>
+  <p class="clock">経過時間 <b id="elapsed">0:00</b></p>
+  <p class="hint">図面の量によっては数分かかります。</p>
+  </div>
+</main>
+
+<main id="work" class="work" hidden>
+  <section class="strip" id="strip" aria-label="確認の状況と概算金額">
+    <ul class="counts" id="counts"></ul>
+    <img class="scene" id="scene" alt="">
+    <div class="total">
+      <p class="total-main"><span>概算合計（税込）</span><strong id="grand">–</strong></p>
+      <div class="total-sub"><span id="excluded"></span><label id="basisLabel"><select id="basis" aria-label="集計の基準にする図面"><option value="design">設計図</option><option value="construction">施工図</option></select>の数量で集計</label><span id="basisText"></span></div>
+    </div>
+  </section>
+
+  <div class="split" id="split">
+    <section class="sheet" id="sheet" aria-label="図面">
+      <div class="sheet-head">
+        <button class="btn" id="closeSheet" type="button">一覧に戻る</button>
+        <div class="pages" id="pageTabs"></div>
+        <div class="zoom">
+          <button class="btn icon" id="zoomOut" type="button" aria-label="縮小">−</button>
+          <button class="btn icon" id="zoomIn" type="button" aria-label="拡大">＋</button>
+          <button class="btn" id="zoomFit" type="button">全体</button>
+          <button class="btn toggle" id="zoomAuto" type="button" aria-pressed="true" title="行を選んだとき、根拠の部分を拡大して表示します">根拠を拡大</button>
+        </div>
+      </div>
+      <div class="viewer" id="viewer" tabindex="0" role="region" aria-label="図面の表示。矢印キーで移動、プラスとマイナスで拡大と縮小">
+        <div class="canvas" id="canvas"><img id="pageImage" alt="読み込んだ図面" draggable="false"><div id="mark" class="mark" hidden></div></div>
+      </div>
+      <p class="cite" id="cite"></p>
+    </section>
+    <div class="divider" id="divider" role="separator" tabindex="0" aria-orientation="vertical" aria-label="図面と一覧の幅" aria-valuemin="25" aria-valuemax="70"></div>
+
+    <section class="data" id="data" aria-label="読み取り結果">
+      <div class="tabs" role="tablist" aria-label="読み取り結果" id="mainTabs">
+        <button role="tab" id="tabTakeoff" aria-controls="takeoff" type="button">数量計算書</button>
+        <button role="tab" id="tabCompare" aria-controls="compare" type="button">図面の比較</button>
+        <button role="tab" id="tabSpec" aria-controls="spec" type="button">仕様書チェック</button>
+        <button role="tab" id="tabCost" aria-controls="cost" type="button">内訳と金額</button>
+        <button role="tab" id="tabActual" aria-controls="actual" type="button">見積の照査</button>
+      </div>
+
+      <div id="takeoff" class="panel" role="tabpanel" aria-labelledby="tabTakeoff">
+        <div class="tools">
+          <div class="seg" id="docTabs" role="group" aria-label="図面"></div>
+          <div class="seg" id="takeoffFilter" role="group" aria-label="表示する行"></div>
+          <button class="btn push" id="addRow" type="button">行を追加</button>
+        </div>
+        <div class="body">
+          <details class="notes" id="notes"><summary id="notesTitle"></summary><ul id="notesList"></ul></details>
+          <table class="grid" id="takeoffTable">
+            <colgroup><col><col style="width:36%"><col style="width:118px"><col style="width:96px"></colgroup>
+            <thead><tr><th>名称・規格</th><th>計算方法</th><th class="num">数量</th><th>確認状態</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div id="compare" class="panel" role="tabpanel" aria-labelledby="tabCompare" hidden>
+        <div class="tools">
+          <div class="seg" id="compareFilter" role="group" aria-label="表示する行"></div>
+          <p class="hint" id="compareNote"></p>
+        </div>
+        <div class="body">
+          <table class="grid" id="compareTable">
+            <colgroup><col><col style="width:11%"><col style="width:11%"><col style="width:11%"><col style="width:17%"><col style="width:15%"></colgroup>
+            <thead><tr><th>名称・規格</th><th class="num">数量表</th><th class="num">設計図</th><th class="num">施工図</th><th class="num">差</th><th class="num">金額への影響</th></tr></thead>
+            <tbody></tbody>
+          </table>
+          <p class="hint after">「数量表」は設計図に書かれた値、「設計図」「施工図」は寸法から計算した値です。差と金額への影響は、施工図から設計図を引いた値です。</p>
+        </div>
+      </div>
+
+      <div id="spec" class="panel" role="tabpanel" aria-labelledby="tabSpec" hidden>
+        <div class="body">
+          <table class="grid" id="specTable">
+            <colgroup><col><col style="width:20%"><col style="width:14%"><col style="width:14%"><col style="width:100px"></colgroup>
+            <thead><tr><th>確認項目・部位</th><th>基準</th><th class="num">設計図</th><th class="num">施工図</th><th>判定</th></tr></thead>
+            <tbody></tbody>
+          </table>
+          <p class="hint after">登録済みの基準だけを確認しています。仕様書全体に適合しているかは判断できません。特記仕様書がある場合は、そちらが優先します。</p>
+        </div>
+      </div>
+
+      <div id="cost" class="panel" role="tabpanel" aria-labelledby="tabCost" hidden>
+        <div class="body">
+          <section class="chart" aria-labelledby="costChartTitle"><h3 id="costChartTitle">工種別の直接工事費</h3><ul id="costChart"></ul></section>
+          <p class="hint before">単価と経費率は仮の値です。書き換えると合計がすぐに変わります。</p>
+          <table class="grid" id="costTable">
+            <colgroup><col><col style="width:20%"><col style="width:21%"><col style="width:20%"></colgroup>
+            <thead><tr><th>名称・規格</th><th class="num">数量</th><th class="num">単価（円）</th><th class="num">金額（円）</th></tr></thead>
+            <tbody></tbody>
+          </table>
+          <table class="sum" id="totals"><tbody></tbody></table>
+        </div>
+      </div>
+
+      <div id="actual" class="panel" role="tabpanel" aria-labelledby="tabActual" hidden>
+        <div class="body">
+          <div class="actual-head">
+            <p class="verdict" id="verdict"></p>
+            <div class="actions">
+              <button class="btn primary" id="apply" type="button">実際の単価と経費率を概算に反映</button>
+              <button class="btn" id="undo" type="button" hidden>反映前に戻す</button>
+              <input type="file" id="actualFile" class="sr" accept=".xlsx,.csv" aria-label="実際の見積書を選ぶ"><label class="btn" for="actualFile" id="actualPick"></label>
+            </div>
+          </div>
+          <div id="actualBody" hidden>
+            <section class="chart" aria-labelledby="actualChartTitle"><h3 id="actualChartTitle">工事価格（税抜）</h3><ul id="actualChart"></ul></section>
+            <table class="sum wide" id="actualTotals"><thead><tr><th></th><th>概算</th><th>実際</th><th>差</th></tr></thead><tbody></tbody></table>
+            <table class="grid" id="actualTable">
+              <colgroup><col><col style="width:18%"><col style="width:15%"><col style="width:16%"><col style="width:15%"></colgroup>
+              <thead><tr><th>実際の見積の項目</th><th class="num">数量<small>実際 / 概算</small></th><th class="num">単価<small>実際 / 概算</small></th><th class="num">金額<small>実際 / 概算</small></th><th class="num">差</th></tr></thead>
+              <tbody></tbody>
+            </table>
+            <details class="links" id="linkBox"><summary id="linkSummary"></summary>
+              <table class="grid plain" id="linkTable"><thead><tr><th>概算の項目</th><th>対応する実際の見積の項目</th></tr></thead><tbody></tbody></table>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+<div id="toast" class="toast" role="status"><span id="toastText"></span><button class="link" id="toastAction" type="button" hidden></button></div>
+<p id="live" class="sr" aria-live="polite"></p>
+<script src="app.js?v={{v}}"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+anthropic>=2.25,<3
+fastapi>=0.168
+uvicorn>=0.58
+python-multipart>=0.0.37
+pypdfium2>=5.16
+pillow>=13
+XlsxWriter>=3.2
+reportlab>=5.2
+openpyxl>=3.1
